@@ -57,6 +57,6 @@ I’m working toward AI engineering roles where I can build real systems: agenti
 
 ## Links
 
-- Portfolio: https://taahirah-dev.vercel.app/
+- Portfolio: https://vectornomad.xyz/
 - LinkedIn: https://www.linkedin.com/in/taahirah-denmark-4b1441196
 - X: https://x.com/shebuildsfire
