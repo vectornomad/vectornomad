@@ -1,62 +1,28 @@
-# Taahirah Denmark — `vectornomad`
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vectornomad"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-orbits?username=vectornomad&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126827805%3Fu%3D8324f92f0dce6c7c6452467d4b2cf785f05e11ea%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/solar-orbits?username=vectornomad&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126827805%3Fu%3D8324f92f0dce6c7c6452467d4b2cf785f05e11ea%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="Taahirah Denmark's languages as planets" />
+</picture></a>
 
-**AI & Software Engineer building AI systems, developer tools, and backend infrastructure.**
+<sub>I am the sun; my languages are the planets and my projects their moons.</sub>
 
-I build local-first AI tools, multi-agent systems, debugging assistants, and full-stack products that solve real workflow problems.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-about?username=vectornomad&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/solar-about?username=vectornomad&mode=dark&v=2026-11-11" width="100%" alt="About Taahirah Denmark: AI &amp;amp; Software Engineer building AI systems, developer tools, and backend infrastructure" />
+</picture>
 
-Currently focused on:
+<a href="https://github.com/vectornomad/career-ops-local"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-card?username=vectornomad&i=0&r=career-ops-local&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/solar-card?username=vectornomad&i=0&r=career-ops-local&mode=dark&v=2026-11-11" width="49%" alt="career-ops-local: Local LLM job search pipeline that evaluates roles, tailors resumes, builds interview prep, and keeps application data private." /></picture></a> <a href="https://github.com/vectornomad/PatchPilot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-card?username=vectornomad&i=1&r=PatchPilot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/solar-card?username=vectornomad&i=1&r=PatchPilot&mode=dark&v=2026-11-11" width="49%" alt="PatchPilot: Open-source AI support engineer for debugging apps, ranking root causes, and generating patch-ready fixes from logs, stack traces, and bug reports." /></picture></a>
+<a href="https://github.com/vectornomad/Recuris"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-card?username=vectornomad&i=2&r=Recuris&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/solar-card?username=vectornomad&i=2&r=Recuris&mode=dark&v=2026-11-11" width="49%" alt="Recuris: " /></picture></a> <a href="https://github.com/vectornomad/Noir"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-card?username=vectornomad&i=3&r=Noir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/solar-card?username=vectornomad&i=3&r=Noir&mode=dark&v=2026-11-11" width="49%" alt="Noir: A terminal-native code editor built for people who want the power of Neovim without the configuration rabbit hole." /></picture></a>
 
-- AI agents
-- LLM tooling
-- RAG / memory systems
-- Developer tools
-- Backend infrastructure
-- Full-stack TypeScript + Python apps
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-stack?username=vectornomad&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/solar-stack?username=vectornomad&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, Python, JavaScript, Java, Rust, CSS" />
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/solar-log?username=vectornomad&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/solar-log?username=vectornomad&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## Featured Work
+<a href="https://github.com/vectornomad">GitHub</a> · <a href="https://vectornomad.xyz/">Website</a> · <a href="https://x.com/shebuildsfire">X</a>
 
-### PatchPilot
-Open-source AI support engineer for debugging apps, ranking root causes, and generating patch-ready fixes from logs, stack traces, and bug reports.
-
-**Stack:** TypeScript, Next.js, FastAPI, Python, PostgreSQL, Docker, Ollama
-
----
-
-### Recuris
-Multi-agent software engineering system that coordinates specialized AI agents to plan, build, test, and document software projects.
-
-**Stack:** Python, agent orchestration, LLM workflows, persistent memory
-
----
-
-### career-ops-local
-Local LLM job search pipeline that evaluates roles, tailors resumes, builds interview prep, and keeps application data private.
-
-**Stack:** Python, Ollama, local automation, Markdown workflows
-
----
-
-## Tech Stack
-
-**Languages:** Python, TypeScript, JavaScript, Java, Rust  
-**Frontend:** React, Next.js, Tailwind CSS  
-**Backend:** FastAPI, Flask, Node.js, Express  
-**AI:** Ollama, local LLMs, RAG, prompt engineering, evals  
-**Data:** PostgreSQL, SQLite, ChromaDB  
-**Tools:** Docker, GitHub Actions, Linux, VS Code, Cursor
-
----
-
-## What I’m building toward
-
-I’m working toward AI engineering roles where I can build real systems: agentic workflows, evaluation pipelines, local-first AI tools, developer infrastructure, and products that make technical work faster.
-
----
-
-## Links
-
-- Portfolio: https://vectornomad.xyz/
-- LinkedIn: https://www.linkedin.com/in/taahirah-denmark-4b1441196
-- X: https://x.com/shebuildsfire
+<sub>Solar System · planets are languages, comets are recent pushes · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vectornomad">GitSkins</a></sub>
