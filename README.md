@@ -1,22 +1,28 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vectornomad"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=vectornomad&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-map?username=vectornomad&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Taahirah Denmark&#x27;s repositories as a metro map, one line per language" /></picture></a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vectornomad"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=vectornomad&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126827805%3Fu%3D8324f92f0dce6c7c6452467d4b2cf785f05e11ea%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=vectornomad&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F126827805%3Fu%3D8324f92f0dce6c7c6452467d4b2cf785f05e11ea%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Taahirah Denmark's projects" />
+</picture></a>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=vectornomad&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-about?username=vectornomad&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="About Taahirah Denmark: AI &amp; Software Engineer building AI systems, developer tools, and backend infrastructure" /></picture>
-
-<a href="https://github.com/vectornomad/GPUShift"><picture><source media="(prefers-color-scheme: light)" srcset="assets/metro/GPUShift-light.svg" /><img src="assets/metro/GPUShift-dark.svg" width="49%" alt="GPUShift: A SwiftUI app and Rust CLI for checking remote GPUs over SSH and running workloads from a Mac." /></picture></a> <a href="https://github.com/vectornomad/Noir"><picture><source media="(prefers-color-scheme: light)" srcset="assets/metro/Noir-light.svg" /><img src="assets/metro/Noir-dark.svg" width="49%" alt="Noir: A keyboard-first terminal editor written in Rust, designed to work with minimal configuration." /></picture></a>
-
-<a href="https://github.com/vectornomad/dispute-desk"><picture><source media="(prefers-color-scheme: light)" srcset="assets/metro/dispute-desk-light.svg" /><img src="assets/metro/dispute-desk-dark.svg" width="49%" alt="Dispute Desk: Replay a simulated payment dispute to see how merchant evidence and review decisions change a customer’s credit status." /></picture></a> <a href="https://github.com/vectornomad/parcel-pick"><picture><source media="(prefers-color-scheme: light)" srcset="assets/metro/parcel-pick-light.svg" /><img src="assets/metro/parcel-pick-dark.svg" width="49%" alt="Parcel Pick: Compare mock carrier quotes and see why the cheapest option can miss a delivery deadline." /></picture></a><br/>
-<a href="https://vectornomad.github.io/dispute-desk/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/metro/dispute-desk-demo-light.svg" /><img src="assets/metro/dispute-desk-demo-dark.svg" width="49%" alt="Try the Dispute Desk demo" /></picture></a> <a href="https://vectornomad.github.io/parcel-pick/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/metro/parcel-pick-demo-light.svg" /><img src="assets/metro/parcel-pick-demo-dark.svg" width="49%" alt="Try the Parcel Pick demo" /></picture></a>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/metro/exploring-light.svg" /><img src="assets/metro/exploring-dark.svg" width="100%" alt="Currently exploring: How distributed workers can retry a task without repeating work that already succeeded. When to run inference locally on Apple Silicon and when to move a workload to a cloud GPU. How to manage process lifecycles and isolate workloads in my Rust sandbox project, SPITE." /></picture>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/metro/tools-light.svg" /><img src="assets/metro/tools-dark.svg" width="100%" alt="Tools and languages: I use Rust for command-line tools, SwiftUI for macOS apps, and Python, TypeScript, Node.js, and PostgreSQL for backend development." /></picture>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=vectornomad&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-stack?username=vectornomad&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Languages: TypeScript, Python, JavaScript, Java, Rust, CSS" /></picture>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=vectornomad&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-log?username=vectornomad&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" /></picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=vectornomad&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=vectornomad&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
 <a href="https://github.com/vectornomad">GitHub</a> · <a href="https://vectornomad.xyz/">Website</a> · <a href="https://x.com/shebuildsfire">X</a>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vectornomad">GitSkins</a></sub>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=vectornomad&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=vectornomad&mode=dark&v=2026-11-11" width="100%" alt="About Taahirah Denmark: Software Engineer • Backend Infrastructure • Distributed Systems · I build developer tools, compute infrastructure and backend systems" />
+</picture>
+
+### Up close
+
+<a href="https://github.com/vectornomad/Noir"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vectornomad&i=0&r=Noir&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=vectornomad&i=0&r=Noir&mode=dark&v=2026-11-11" width="49%" alt="Noir: A terminal-native code editor built for people who want the power of Neovim without the configuration rabbit hole." /></picture></a> <a href="https://github.com/vectornomad/GPUShift"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vectornomad&i=1&r=GPUShift&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=vectornomad&i=1&r=GPUShift&mode=dark&v=2026-11-11" width="49%" alt="GPUShift: A macOS GPU orchestration platform for cloud AI, rendering, and gaming workloads." /></picture></a>
+<a href="https://github.com/vectornomad/parcel-pick"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vectornomad&i=2&r=parcel-pick&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=vectornomad&i=2&r=parcel-pick&mode=dark&v=2026-11-11" width="49%" alt="parcel-pick: An independent shipping decision demo with mock carrier quotes" /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=vectornomad&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=vectornomad&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vectornomad">GitSkins</a></sub>
