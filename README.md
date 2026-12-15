@@ -1,13 +1,7 @@
-Taahirah Denmark
-Software Engineer · Backend Infrastructure · Distributed Systems
-
-I build developer tools in Rust and backend services in Python and TypeScript. I’m especially interested in how software handles failure, from a dropped SSH connection to a job that needs to resume on another machine.
-
-I previously worked on backend APIs and recommendation features as a software engineering intern at Series. I’m finishing my B.S. in Computer Science at Lewis University, with graduation expected in May 2027.
-
-Based in Illinois · Open to fully remote U.S. roles
-
-Portfolio · LinkedIn · X
+picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=vectornomad&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=vectornomad&mode=dark&v=2026-11-11" width="100%" alt="About Taahirah Denmark: AI &amp;amp; Software Engineer building AI systems, developer tools, and backend infrastructure" />
+</picture>
 
 <a href="https://www.gitskins.com/github-profile-readme-generator"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=vectornomad&amp;mode=light&amp;v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-map?username=vectornomad&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Taahirah Denmark’s repositories mapped by programming language" /></picture></a>
 
